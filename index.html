@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WS Weather Tracker</title>
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+    <header class="site-header">
+        <h1 class="header-title">Weather Tracker</h1>
+        <p class="header-text">Whether you're watching the weather or want a warning on the warm and windy, you're welcome to witness it here!</p>
+        <div class="location-container">
+            <label for="" class="location-label">City/Zip Code:</label>
+            <input type="text" id="location-input" placeholder="Enter city or zip code" class="location-input">
+        </div>
+    </header>
+    <section class="main-container">
+        <div class="forecast-container">
+            <img 
+                src="https://media.istockphoto.com/id/1007768414/photo/blue-sky-with-bright-sun-and-clouds.jpg?s=612x612&w=0&k=20&c=MGd2-v42lNF7Ie6TtsYoKnohdCfOPFSPQt5XOz4uOy4=" 
+                alt="Depicting the forecast" 
+                id="forecast-image" 
+                />
+
+                <!-- Comment -->
+            <div class="forecast-info">
+                <h3>Forecast</h3>
+                <ul>
+                    <li class="forecast-detail">
+                        <div>
+                            <h4>Date</h4>
+                            <span id="date-detail">Oct 16th, 2025</span>
+                        </div>
+                    </li>
+                    <li class="forecast-detail">
+                        <div>
+                            <h4>Weather</h4>
+                            <span id="weather-detail">Sunny</span>
+                        </div>
+                    </li>
+                    <li class="forecast-detail">
+                        <div>
+                            <h4>Average temperature</h4>
+                            <span id="temp-detail">80f</span>
+                        </div>
+                    </li>
+                    <li class="forecast-detail">
+                        <div>
+                            <h4>Humidity</h4>
+                            <span id="humidity-detail">50%</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="forecast-controls">
+            <button id="prev-button">Previous Day</button>
+            <button id="weather-button" class="weather-button">Get Weather</button>
+            <button id="next-button">Next Day</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <ul>
+            <li>
+                <p>&copy; 2025 Weather Tracker</p>
+            </li>
+            <li><a href="https://www.linkedin.com/in/skylerhalll/">Linkedin</a></li>
+            <li><a href="https://github.com/skyler-hall">Github</a></li>
+        </ul>
+    </footer>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
